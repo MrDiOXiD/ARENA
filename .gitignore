@@ -1,0 +1,20 @@
+node_modules/
+.next/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+test-results/
+playwright-report/
+.local/
+backend/src/generated/
+**/next-env.d.ts
+*.pem
+
+# These applications have their own Git repositories.
+/main-site/
+/admin-panel/
+/backend/
